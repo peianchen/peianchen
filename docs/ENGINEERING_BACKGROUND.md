@@ -1,126 +1,87 @@
-# Engineering Background | Pei An Chen
+# Pei An Chen | Engineering notes and project index
 
-> Embedded biomedical sensing, research instrumentation, and FPGA systems
+[Back to profile](../README.md) · [繁體中文](ENGINEERING_BACKGROUND.zh-TW.md) · [Full portfolio](https://peianchen.github.io/peian-chen/en/#projects) · [Contact](mailto:chen861019@gmail.com)
 
-[English](ENGINEERING_BACKGROUND.md) · [繁體中文](ENGINEERING_BACKGROUND.zh-TW.md) · [Portfolio / 中文](https://peianchen.github.io/peian-chen/) · [Portfolio / English](https://peianchen.github.io/peian-chen/en/) · [Email](mailto:chen861019@gmail.com)
+These 22 projects are grouped by engineering question. Each title opens a case study with the architecture, figures, verification conditions and limitations.
 
-I am Pei An Chen, a **Ph.D. student in Electrical Engineering at National Yang Ming Chiao Tung University (NYCU)**, Taiwan. I develop sensing systems and research equipment around the measurement and control needs of experiments. My work includes device firmware, communication interfaces, application software, and data processing to turn research ideas into systems that can be operated and evaluated.
+**Research focus** · A wearable must keep recording when the phone is out of range. A camera on a rotating platform must maintain its cadence despite variable SD write times. In both systems I track when the device acted, when data was saved and when the receiver acknowledged it.
 
-![Verilog](https://img.shields.io/badge/Verilog-1E4A7A?style=flat-square)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Zephyr](https://img.shields.io/badge/Zephyr_RTOS-684D8A?style=flat-square&logo=zephyrproject&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![FPGA](https://img.shields.io/badge/FPGA-RTL_Design-C63C15?style=flat-square)
+## Wearables and data
 
-I focus on how the parts work together: acquiring and preserving data, controlling devices, and tracing faults when something goes wrong. My current work centers on low-power sensing, BLE device integration, and FPGA logic design. I use measurements, simulation, and technical documentation to explain design decisions and their limits.
+**[ThermoPatch-nRF54L15](https://peianchen.github.io/peian-chen/en/projects/thermopatch-nrf54l15/)** · The R2 board checks infrared readings and stores 1,440 valid samples. The R35 CAD views show sensor alignment and two seals.
 
-## Engineering Portfolio
+**[ThermoPatch V2](https://peianchen.github.io/peian-chen/en/projects/thermopatch-v2/)** · In a local interrupted-upload test, 20 of 100 records stayed acknowledged and 80 remained queued. Device retrieval and upload progress are tracked separately.
 
-| Domain | What I build | Core technologies |
-| --- | --- | --- |
-| Wearable biosensing | Multi-location temperature and sweat-pressure sensing, synchronized physiological data, and device history | Nordic nRF, BLE, MLX90614, Android, Wear OS |
-| Embedded-to-cloud platforms | Mobile acquisition, offline persistence, device identity, authenticated synchronization, and research dashboards | Kotlin, Jetpack Compose, Room, Firebase, Flask |
-| Electrochemical instrumentation | Portable chronoamperometry systems with single-button workflows, TFT feedback, and SD logging | EmStat Pico, C/C++, SPI, MethodSCRIPT |
-| Microfluidic systems | Pump and valve sequencing, stop-flow observation, smartphone imaging, and payload integration | ESP32, PlatformIO, PDMS, micropumps, Android |
-| Space and biological experiments | Periodic high-resolution imaging and feedback-controlled reduced-gravity motion platforms | ESP32-S3, OV5640, closed-loop control, PID |
-| FPGA and digital systems | Verilog RTL, state machines, memories, processors, HPS-FPGA integration, and self-checking verification | Verilog, Quartus, Qsys, Questa, DE1-SoC |
+**[ThermoPatch](https://peianchen.github.io/peian-chen/en/projects/thermopatch/)** · The original Android app maps BLE temperature and battery notifications to six body sites. A battery update does not make an older reading fresh.
 
-## System Design Focus
+**[PressiBLE](https://peianchen.github.io/peian-chen/en/projects/pressible/)** · The patch normalizes the signal against its baseline and transmits a grade. The phone cannot reconstruct raw pressure from that grade alone.
 
-- **Cross-layer integration**: firmware, communication, application state, persistence, and analysis are designed as one system.
-- **Hardware-aware software**: timing, power, memory retention, calibration, radio behavior, and physical interfaces are treated as design constraints.
-- **Evidence-based validation**: simulation, successful builds, bench measurements, and experimentally verified behavior are documented separately.
-- **Research usability**: projects emphasize reproducible acquisition, interpretable data, clear procedures, and maintainable iteration.
+**[Biosignal Study Dashboard](https://peianchen.github.io/peian-chen/en/projects/biosignal-dashboard/)** · The dashboard computes interval summaries before reducing the plotted points. A gap in the recording must remain visible after downsampling.
 
-## Featured Projects
+**[Galaxy Watch Sensor Monitor](https://peianchen.github.io/peian-chen/en/projects/galaxy-watch/)** · A single Wear OS request distinguishes a valid callback, an empty result and a timeout. Wrist skin and ambient readings stay separate.
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [ThermoPatch](https://github.com/peianchen/ThermoPatch) | Multi-sensor BLE body-temperature platform with Android visualization, Firebase synchronization, and OTA firmware updates | Kotlin, Jetpack Compose, BLE, Firebase, nRF52840 |
-| [SpaceCellCam](https://github.com/peianchen/SpaceCellCam) | ESP32-S3 and OV5640 platform for periodic, LED-assisted high-resolution biological imaging | C++, Python, ESP32-S3, OV5640, microSD |
-| [Space BMC Core RTL](https://github.com/peianchen/Space-BMC-Core-SEMC) | Parameterized Verilog-2001 heartbeat timeout monitor with cycle-accurate boundary, clearing, and restart checks | Verilog, Questa, FPGA |
-| [nRF54L15 MLX90614](https://github.com/peianchen/nRF54L15_MLX90614) | Zephyr/NCS infrared-temperature firmware and low-power analysis for the XIAO nRF54L15 | C, Zephyr, I2C, BLE |
-| [Galaxy Watch Sensor Monitor](https://github.com/peianchen/GalaxyWatchSensorMonitor) | Wear OS application for Samsung skin-temperature acquisition and sensor research | Kotlin, Wear OS, Samsung Health Sensor SDK |
-| [Data Structures & Graph Algorithms](https://github.com/peianchen/NYCU-Data-Structures-Graph-Algorithms) | Nine C assignments covering sorting, BFS, sparse matrices, expression evaluation, segment trees, Huffman coding, MST, and shortest paths, with documented results and limitations | C, GCC, Python, Graphviz |
-| [Taipei Bus Live](https://github.com/peianchen/taipei-bus-live) | Beta real-time bus map with route and vehicle search, marker clustering, route matching, and short-term position estimation from official snapshots | JavaScript, Node.js, MapLibre GL JS |
 
-**Coursework archive:** [NYCU-AFPGA](https://github.com/peianchen/NYCU-AFPGA-Labs) contains eight documented Verilog and DE1-SoC labs, from combinational logic and FSMs to RAM, processors, and HPS/Qsys integration. The public edition includes curated documentation, source and experiment images.
+## Space research systems
 
-## Research Experience
+**[SpaceCellCam](https://peianchen.github.io/peian-chen/en/projects/spacecellcam/)** · An ESP32-S3 sequences lighting, image capture and storage. If the JPEG fits in a separate buffer, the OV5640 can enter standby before the SD write.
 
-| Platform | Engineering contributions |
-| --- | --- |
-| Microgravity simulation | Dual-axis Random Positioning Machine, embedded multi-axis motion control, sensor and imaging integration, and real-time acquisition |
-| Wearable IoT devices | nRF52840 sensing nodes, BLE communication, mobile and cloud data management, and LVGL device interfaces |
-| Biomimetic microfluidic bioengineering | Thermotaxis/rheotaxis-based sorting, temperature-gradient control, image-based motion analysis, and automated acquisition |
+**[Space Microfluidic Payload](https://peianchen.github.io/peian-chen/en/projects/space-payload/)** · The ground prototype connects four valves to a common manifold. Reading back a command verifies controller state, not physical valve travel.
 
-- **2025:** Research presentation at Texas A&M University; poster at the RIES-CEFMS Joint Symposium, Hokkaido University.
-- **2024:** CES TTA Taiwan Tech Pavilion exhibition; oral presentation at the DMS (NAIST)-CEFMS (NYCU) Joint Symposium; ICSS poster presentation.
-- **2023:** Future Tech Award; selected for the FITI Innovation & Entrepreneurship Program.
-- **2021:** Honorable mention in a biomedical innovation concept competition.
-- **2017-2019:** Robotics and AIoT competition experience, including first-place results in AIoT robotics, Moving Mountains, and an IoT intelligent-control community showcase.
+**[Dual-Axis Gravity Controller](https://peianchen.github.io/peian-chen/en/projects/gravity-controller/)** · Angle feedback and feedforward plus PID control set the dwell time in each orientation. Separate builds implement symmetric and Mars schedules.
 
-The [full portfolio](https://peianchen.github.io/peian-chen/en/#research) retains the detailed competition archive and journal records for *Biosensors & Bioelectronics* and *Sensors and Actuators A*.
+**[RPM Orientation Lab](https://peianchen.github.io/peian-chen/en/projects/rpm-orientation/)** · In the constant-speed simulation, opposing directions largely cancelled, yet polar density reached 7.32 times the spherical mean. A small mean vector does not imply uniform coverage.
+
+**[Space BMC Core / SEMC](https://peianchen.github.io/peian-chen/en/projects/space-bmc/)** · A heartbeat can clear a timeout before the host is healthy. The integrated prototype’s 4,906 RTL checks include the standalone monitor’s 15 checks.
+
+
+## Instruments, fluids and imaging
+
+**[ECsnap](https://peianchen.github.io/peian-chen/en/projects/ecsnap/)** · The handheld chronoamperometer displays sample 51 and saves the current trace to microSD. Concentration estimates require a separate calibration.
+
+**[Smart Stop-Flow](https://peianchen.github.io/peian-chen/en/projects/stop-flow/)** · Two pumps and three valves are coordinated with image review. Frame timestamps bound a candidate stop interval rather than measuring hydraulic dead time directly.
+
+**[Passive PVA Sponge Pump](https://peianchen.github.io/peian-chen/en/projects/pva-pump/)** · The outlet sponge provides passive transport after loading. Archived images compare liquid-front positions with and without the sponge.
+
+**[Biological Image Analysis](https://peianchen.github.io/peian-chen/en/projects/bioimage-analysis/)** · Registering frames before combining masks helps preserve thin structures when the entire field shifts. A synthetic translation test isolates that effect.
+
+**[GaN Microchannel Cooling](https://peianchen.github.io/peian-chen/en/projects/microchannel-cooling/)** · Of 384 isothermal EPC2206 model points, 78 admitted more than one temperature. Agreement between voltage predictions is not proof of cooling performance.
+
+
+## Digital IC and FPGA design
+
+**[SKY130 Counter](https://peianchen.github.io/peian-chen/en/projects/sky130-counter/)** · A 4-bit counter passed 42 functional checks at each of three stages. Across nine timing corners the minimum setup and hold slacks were +13.5726 ns and +0.1210 ns.
+
+**[NYCU-AFPGA](https://peianchen.github.io/peian-chen/en/projects/afpga/)** · Eight DE1-SoC labs progress from logic and memory to HPS control. In Lab 8 the LED marks position while the display shows the low hexadecimal digit of a round-trip count.
+
+
+## Software and algorithms
+
+**[Taipei Bus Live](https://peianchen.github.io/peian-chen/en/projects/taipei-bus/)** · Route matching uses heading and previous progress to resolve overlapping roads. The official stop estimate is independent of the animated marker. [Open the live map](https://taipei-bus-live.onrender.com/)
+
+**[Open LDAC Windows](https://peianchen.github.io/peian-chen/en/projects/open-ldac/)** · One 30-second trial sent 5,626 packets. Two attempts with a longer source timed out. The sender log does not measure receiver quality.
+
+**[Deep Learning in Medical Image Analysis](https://peianchen.github.io/peian-chen/en/projects/medical-imaging/)** · Five assignments cover classification, masks and boxes. With 16 people in one MRI validation set, a single prediction changes accuracy by 6.25 percentage points.
+
+**[Data Structures & Graph Algorithms](https://peianchen.github.io/peian-chen/en/projects/data-structures/)** · Nine C assignments include a graph where the shortest-path tree is also a minimum spanning tree. A separate example shows when those objectives diverge.
+
+## Tools in context
+
+- **Boards and mechanics:** KiCad circuits and PCB layout, SolidWorks fit checks, power management, infrared sensing, angle feedback and bench diagnostics.
+- **Firmware:** Nordic nRF, ESP32, Raspberry Pi, Zephyr, nRF Connect SDK, PlatformIO, C/C++, BLE/GATT, I²C, SPI and UART.
+- **Applications and data:** Kotlin, Jetpack Compose, Wear OS, Room, WorkManager, Firebase, Flask, Node.js and MapLibre.
+- **Imaging and modelling:** Python, OpenCV, PyTorch and LTspice. Model predictions, software tests and experimental measurements are evaluated separately.
+- **Digital design:** Verilog, Quartus, Platform Designer, Questa, LibreLane, KLayout and OpenSTA.
+
+## Research experience
+
+- **2025** · Research exchange at Texas A&M University and a poster at the RIES-CEFMS Joint Symposium, Hokkaido University.
+- **2024** · CES Taiwan Tech Pavilion exhibition, DMS-CEFMS Joint Symposium talk and ICSS poster.
+- **2023** · Future Tech Award and selected for the FITI Innovation & Entrepreneurship Program.
+- **2021** · Honorable mention in a biomedical innovation competition.
 
 ## Education
 
-| Period | Education |
-| --- | --- |
-| 2022-present | Ph.D. student, Electrical Engineering, NYCU; expected June 2027 |
-| 2020-2022 | Master's degree, Biomedical Engineering, National Yang Ming Chiao Tung University |
-| 2016-2020 | Bachelor's degree, Biomechatronic Engineering, National Ilan University |
+- **2022–present** · Ph.D. student in Electrical Engineering, NYCU. Expected graduation: June 2027.
+- **2020–2022** · Master's degree in Biomedical Engineering, NYCU.
 
-Languages: Chinese, English, and basic Japanese.
-
-## Technical Skills
-
-Selected capabilities and representative tools from my project work.
-
-### Hardware & Digital Design
-
-- **FPGA / RTL Design:** digital logic implementation and SoC peripheral integration using Verilog, Quartus, and Qsys / Platform Designer, with DE1-SoC project experience
-- **Digital Verification:** testbench development, waveform-based debugging, and functional verification of stateful and datapath logic using Questa/ModelSim
-- **Circuit & PCB Design:** schematic capture and PCB layout using KiCad
-- **Hardware & System Integration:** hardware-software co-design, subsystem integration, and experimental system development
-
-### Embedded Firmware & Sensing
-
-- **Embedded Platform Development:** device firmware and peripheral integration across microcontroller and single-board-computer platforms, including Nordic nRF, ESP32, Arduino-compatible boards, and Raspberry Pi
-- **Firmware Development:** C/C++ firmware, event-driven control, state machines, and embedded user interfaces; experience with Zephyr / nRF Connect SDK, Arduino, PlatformIO, and LVGL
-- **Device Connectivity:** wireless communication, protocol integration, and device data exchange, with BLE/GATT, OTA/DFU, I2C, SPI, and UART project experience
-- **Low-Power Sensing:** acquisition scheduling, persistent data logging, power-state management, calibration, and measurement-based evaluation
-
-### Software & Data Integration
-
-- **Programming:** firmware, application, and analysis-tool development using C/C++, Python, Kotlin, and JavaScript; web interface development with HTML/CSS
-- **Mobile Applications:** device-connected Android and Wear OS applications, UI state management, and asynchronous data processing using Jetpack Compose, ViewModel, coroutines / Flow, and sensor SDKs
-- **Data Persistence & Synchronization:** offline storage, background processing, authentication, and device-to-cloud data flows using Room / SQLite, WorkManager, and Firebase
-- **Web & Desktop Applications:** interactive dashboards, data visualization, and analysis interfaces, with Flask, Node.js, MapLibre GL JS, PyQt5, and GitHub Pages project experience
-
-### Data Analysis & Biological Imaging
-
-- **Scientific Computing:** numerical processing, time-series analysis, feature extraction, and visualization using the Python scientific stack, including NumPy, pandas, SciPy, and Matplotlib
-- **Image Analysis:** image-processing workflows for biological experiments, including preprocessing, segmentation, registration, and motion analysis using OpenCV and scikit-image
-- **Research Data Workflows:** acquisition, annotation, visualization, and analysis-result comparison, with Python and LabVIEW experience
-
-### Research Systems & Engineering Workflow
-
-- **Research Instrumentation:** measurement and control system development for biomedical and biological experiments, with wearable sensing, electrochemistry, microfluidics, and imaging applications
-- **Motion & Feedback Control:** closed-loop control and multi-axis system integration, with PID and Random Positioning Machine project experience
-- **Development & Debugging:** version control, build workflows, log-based diagnosis, and cross-layer integration testing; tools include Git, Gradle, GCC, serial diagnostics, and Android Logcat
-- **Documentation & Validation:** reproducible test procedures, technical documentation, and automated publishing workflows, with simulation, build results, and bench measurements documented separately
-
-## Current Direction
-
-- Building reliable low-power, multi-device wearable sensing workflows
-- Integrating biosignal, electrochemical, microfluidic, and imaging data into research-ready systems
-- Developing FPGA control and reliability modules with reproducible verification
-- Improving closed-loop motion platforms for reduced-gravity experiments
-
-Contact: **[chen861019@gmail.com](mailto:chen861019@gmail.com)**. See the [Chinese website](https://peianchen.github.io/peian-chen/) or [English website](https://peianchen.github.io/peian-chen/en/) for the complete portfolio.
-
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=peianchen&theme=github)
+[Research and engineering experience](https://peianchen.github.io/peian-chen/en/#research) · [Email](mailto:chen861019@gmail.com)

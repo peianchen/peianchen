@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="400" viewBox="0 0 1520 400" role="img" aria-labelledby="name note">
+  <title id="name">PEIAN.LAB / Pei An Chen</title>
+  <desc id="note">Wearable sensing and space systems. A signal runs into an orbital grid.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".2">
+      <stop stop-color="#070f21"/><stop offset=".5" stop-color="#0a1931"/><stop offset="1" stop-color="#0a234b"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#2489ff" stop-opacity=".6"/><stop offset=".65" stop-color="#0b6ff1" stop-opacity=".25"/><stop offset="1" stop-color="#167bec" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="body" cx=".63" cy=".78" r=".82">
+      <stop stop-color="#050e21"/><stop offset=".67" stop-color="#0a2248"/><stop offset=".91" stop-color="#144f9b"/><stop offset="1" stop-color="#489cff"/>
+    </radialGradient>
+    <linearGradient id="trace"><stop stop-color="#448bdb" stop-opacity="0"/><stop offset=".26" stop-color="#7bbaff"/><stop offset=".60" stop-color="#caf9ff"/><stop offset="1" stop-color="#51b1ff"/></linearGradient>
+    <linearGradient id="orb"><stop stop-color="#3589ff" stop-opacity=".2"/><stop offset=".46" stop-color="#7ecfff"/><stop offset=".85" stop-color="#cef6ff"/><stop offset="1" stop-color="#428aff" stop-opacity=".5"/></linearGradient>
+    <clipPath id="face"><circle r="169"/></clipPath>
+    <path id="ring" d="M-337 0A337 77 0 0 0 337 0"/>
+    <path id="star" d="M0-10 1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4Z"/>
+    <path id="wave" d="M717 222h57l13-8 13 8h15l15-31 19 98 27-151 19 107 11-23h31l22-23h47"/>
+  </defs>
+  <rect width="1520" height="400" fill="url(#sky)"/>
+  <g stroke="#81b7ff" stroke-opacity=".09" fill="none"><path d="M800 0v400"/><path d="M880 0v400"/><path d="M960 0v400"/><path d="M1040 0v400"/><path d="M1120 0v400"/><path d="M1200 0v400"/><path d="M1280 0v400"/><path d="M1360 0v400"/><path d="M1440 0v400"/><path d="M1520 0v400"/><path d="M760 40h760"/><path d="M760 120h760"/><path d="M760 200h760"/><path d="M760 280h760"/><path d="M760 360h760"/></g>
+  <circle cx="1190" cy="177" r="381" fill="url(#halo)"/>
+  <g fill="#acd6ff" opacity=".75"><circle cx="755" cy="12" r="0.95"/><circle cx="1125" cy="58" r="1.45"/><circle cx="761" cy="122" r="1"/><circle cx="1199" cy="204" r="1.9"/><circle cx="903" cy="304" r="0.9"/><circle cx="1409" cy="43" r="0.95"/><circle cx="1181" cy="179" r="1.45"/><circle cx="987" cy="333" r="1"/><circle cx="827" cy="126" r="1.9"/><circle cx="1469" cy="316" r="0.9"/><circle cx="1377" cy="145" r="0.95"/><circle cx="1319" cy="371" r="1.45"/><circle cx="1295" cy="236" r="1"/><circle cx="1305" cy="119" r="1.9"/><circle cx="1349" cy="20" r="0.9"/><circle cx="1427" cy="318" r="0.95"/><circle cx="771" cy="255" r="1.45"/><circle cx="917" cy="210" r="1"/><circle cx="1097" cy="183" r="1.9"/><circle cx="1311" cy="174" r="0.9"/><circle cx="791" cy="183" r="0.95"/><circle cx="1073" cy="210" r="1.45"/><circle cx="1389" cy="255" r="1"/><circle cx="971" cy="318" r="1.9"/><circle cx="1355" cy="20" r="0.9"/><circle cx="1005" cy="119" r="0.95"/><circle cx="1457" cy="236" r="1.45"/><circle cx="1175" cy="371" r="1"/><circle cx="927" cy="145" r="1.9"/><circle cx="1481" cy="316" r="0.9"/><circle cx="1301" cy="126" r="0.95"/><circle cx="1155" cy="333" r="1.45"/><circle cx="1043" cy="179" r="1"/><circle cx="965" cy="43" r="1.9"/><circle cx="921" cy="304" r="0.9"/><circle cx="911" cy="204" r="0.95"/><circle cx="935" cy="122" r="1.45"/><circle cx="993" cy="58" r="1"/><circle cx="1085" cy="12" r="1.9"/><circle cx="1211" cy="363" r="0.9"/><circle cx="1371" cy="353" r="0.95"/><circle cx="797" cy="361" r="1.45"/><circle cx="1025" cy="387" r="1"/><circle cx="1287" cy="52" r="1.9"/><circle cx="815" cy="114" r="0.9"/><circle cx="1145" cy="194" r="0.95"/><circle cx="1509" cy="292" r="1.45"/><circle cx="1139" cy="29" r="1"/><circle cx="803" cy="163" r="1.9"/><circle cx="1269" cy="315" r="0.9"/><circle cx="1001" cy="106" r="0.95"/><circle cx="767" cy="294" r="1.45"/><circle cx="1335" cy="121" r="1"/><circle cx="1169" cy="345" r="1.9"/><circle cx="1037" cy="208" r="0.9"/><circle cx="939" cy="89" r="0.95"/><circle cx="875" cy="367" r="1.45"/><circle cx="845" cy="284" r="1"/><circle cx="849" cy="219" r="1.9"/><circle cx="887" cy="172" r="0.9"/><circle cx="959" cy="143" r="0.95"/><circle cx="1065" cy="132" r="1.45"/><circle cx="1205" cy="139" r="1"/><circle cx="1379" cy="164" r="1.9"/><circle cx="819" cy="207" r="0.9"/><circle cx="1061" cy="268" r="0.95"/><circle cx="1337" cy="347" r="1.45"/><circle cx="879" cy="65" r="1"/><circle cx="1223" cy="180" r="1.9"/><circle cx="833" cy="313" r="0.9"/><circle cx="1245" cy="85" r="0.95"/></g>
+  <g fill="#ceebff">
+    <use href="#star" x="951" y="68"/><use href="#star" x="1438" y="250"/><use href="#star" x="776" y="359"/>
+  </g>
+  <g stroke="url(#trace)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <use href="#wave" stroke-width="17" opacity=".09"/>
+    <use href="#wave" stroke-width="4.5"/>
+    <path stroke-width="1.8" opacity=".6" d="M634 103h172l13 13h81l20-20h76m-321 213h108l23 23h80l55-55h83m-370 52h83l22 22h139l59-59h52"/>
+  </g>
+  <g fill="#90d9ff"><circle cx="996" cy="96" r="4"/><circle cx="1006" cy="199" r="6"/><circle cx="1024" cy="277" r="5"/><circle cx="1009" cy="292" r="4"/></g>
+  <g transform="translate(1194 204)">
+    <g transform="rotate(-22)" fill="none" stroke="#9ad8ff">
+      <ellipse rx="337" ry="77" stroke-width="2" opacity=".7"/>
+      <ellipse rx="388" ry="102" opacity=".5" stroke-dasharray="5 10"/>
+    </g>
+    <circle r="189" stroke="#b5dfff" stroke-width="2" stroke-dasharray="1 10" opacity=".65" fill="none"/>
+    <circle r="169" fill="url(#body)" stroke="#97d7ff" stroke-width="3"/>
+    <g clip-path="url(#face)" transform="rotate(19)" fill="none" stroke="#72bdff" stroke-width="1.4" opacity=".55">
+      <ellipse rx="47" ry="169"/><ellipse rx="91" ry="169"/><ellipse rx="130" ry="169"/><ellipse rx="158" ry="169"/>
+      <path d="M0-169V169M-167-174Q0-98 167-174M-176-153Q0-61 176-153M-176-124Q0-22 176-124M-176-88Q0 15 176-88M-176-49Q0 57 176-49M-176-8Q0 96 176-8M-176 32Q0 132 176 32M-176 72Q0 167 176 72M-176 110Q0 193 176 110M-176 146Q0 205 176 146"/>
+      <path stroke="#afeaff" stroke-width="3" d="M-176-8Q0 96 176-8"/>
+    </g>
+    <g transform="rotate(-22)" fill="none">
+      <use href="#ring" stroke="#5bb7ff" stroke-width="14" opacity=".15"/>
+      <use href="#ring" stroke="url(#orb)" stroke-width="3.5"/>
+      <circle cx="219" cy="58.5" r="25" fill="#6cdcff" opacity=".12"/>
+      <circle cx="219" cy="58.5" r="14" stroke="#82e1ff" stroke-width="2.5"/>
+      <circle cx="219" cy="58.5" r="7" fill="#f4fcff"/>
+    </g>
+    <g fill="#e5f8ff"><circle cx="-72" cy="-38" r="5"/><circle cx="53" cy="-87" r="4"/><circle cx="94" cy="75" r="5"/></g>
+  </g>
+  <g transform="translate(77 63)">
+    <g fill="none" stroke="#76beff" stroke-width="4">
+      <rect width="40" height="40" rx="9"/><path d="M8 27l9-14h9l6 7-6 7h-9"/>
+    </g>
+    <text x="60" y="31" fill="#a9d5ff" font-family="Consolas,monospace" font-size="30" font-weight="bold" letter-spacing="4">PEIAN.LAB</text>
+  </g>
+  <text x="68" y="239" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="122" font-weight="700" letter-spacing="-4" fill="#f6faff">Pei An Chen</text>
+  <text x="78" y="313" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="38" fill="#afd9ff">Wearable sensing<tspan dx="13" fill="#69afff">/</tspan><tspan dx="13">Space systems</tspan></text>
+</svg>
