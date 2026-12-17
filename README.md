@@ -1,43 +1,48 @@
-[![Pei An Chen | Wearable sensing and space systems](assets/peian-lab.png)](https://peianchen.github.io/peian-chen/en/)
+# Pei An Chen | 陳沛安
 
-**English** · [繁體中文](https://github.com/peianchen/peianchen/blob/main/README.zh-TW.md)　/　[Portfolio](https://peianchen.github.io/peian-chen/en/) · [All 22 projects](https://github.com/peianchen/peianchen/blob/main/docs/ENGINEERING_BACKGROUND.md) · [Email](mailto:chen861019@gmail.com)
+**Embedded biomedical sensing · Research instrumentation · FPGA systems**
 
-I'm **Pei An Chen (陳沛安)**, a Ph.D. student in Electrical Engineering at National Yang Ming Chiao Tung University (NYCU), Taiwan. I build wearable sensors and ground equipment for space experiments, from the board and firmware to the Android app and analysis tools.
+[Portfolio](https://peianchen.github.io/peian-chen/en/) · [繁體中文](README.zh-TW.md) · [Email](mailto:chen861019@gmail.com)
 
-A gap in a temperature trace and a missing camera frame raise the same question: **did the device miss the measurement, or did the data stop moving?** I use sequence numbers, timestamps and hardware tests to tell those cases apart.
+I am an Electrical Engineering Ph.D. student at National Yang Ming Chiao Tung University, Taiwan, with expected graduation in June 2027. I develop sensing devices, firmware and applications around experimental measurement and control needs.
 
-## Selected work
+My work connects physical signals with usable data: acquisition timing, device communication, application state, storage and analysis. Project documentation records the design choices and distinguishes software checks, simulation and physical measurements.
 
-<p align="center">
-  <a href="https://peianchen.github.io/peian-chen/en/projects/thermopatch-nrf54l15/#evidence"><img src="https://peianchen.github.io/peian-chen/img/evidence/thermopatch-r35-exploded-en.png" alt="ThermoPatch R35 exploded CAD view with the R2 board" width="29%"></a>
-  <a href="https://peianchen.github.io/peian-chen/en/projects/spacecellcam/#evidence"><img src="https://peianchen.github.io/peian-chen/img/evidence/spacecellcam-archived-integration.jpg" alt="SpaceCellCam camera mounted on the dual-axis platform" width="37%"></a>
-  <a href="https://peianchen.github.io/peian-chen/en/projects/sky130-counter/#evidence"><img src="https://peianchen.github.io/peian-chen/img/evidence/sky130-routing.png" alt="Metal routing on the SKY130 counter layout" width="28%"></a>
-</p>
+## Selected Systems
 
-**[ThermoPatch](https://peianchen.github.io/peian-chen/en/projects/thermopatch-nrf54l15/) · Wearable sensing**<br>
-The custom R2 board logs up to 1,440 temperature samples while the phone is away. In one bench check, the phone showed 29 records and the board held 31. The last two arrived after the phone snapshot. [R35 enclosure](https://peianchen.github.io/peian-chen/en/projects/thermopatch-nrf54l15/#evidence) · [Android sync](https://peianchen.github.io/peian-chen/en/projects/thermopatch-v2/) · [PressiBLE sweat pressure](https://peianchen.github.io/peian-chen/en/projects/pressible/)
+| Project | Engineering question | Explore |
+| --- | --- | --- |
+| **ThermoPatch** | How can multiple BLE sensor patches share a clear monitoring and firmware-maintenance workflow? | [Case study](https://peianchen.github.io/peian-chen/en/projects/thermopatch/) · [Android source](https://github.com/peianchen/ThermoPatch) |
+| **SpaceCellCam** | How should lighting, focus, camera memory and SD writes fit into a repeatable capture cycle? | [Case study](https://peianchen.github.io/peian-chen/en/projects/spacecellcam/) · [Firmware](https://github.com/peianchen/SpaceCellCam) |
+| **Space BMC Core** | Exactly when should a missing heartbeat assert a timeout, and what clears it? | [Case study](https://peianchen.github.io/peian-chen/en/projects/space-bmc/) · [RTL and testbench](https://github.com/peianchen/Space-BMC-Core-SEMC) |
 
-**[SpaceCellCam](https://peianchen.github.io/peian-chen/en/projects/spacecellcam/) · Space research**<br>
-On a rotating platform, a slow SD write can look like a late exposure. I track capture attempts separately from file completion and use a frame copy to let the camera enter standby sooner. [Dual-axis control](https://peianchen.github.io/peian-chen/en/projects/gravity-controller/) · [Orientation simulation](https://peianchen.github.io/peian-chen/en/projects/rpm-orientation/) · [Microfluidic payload](https://peianchen.github.io/peian-chen/en/projects/space-payload/)
+## Research and Engineering
 
-**[SKY130](https://peianchen.github.io/peian-chen/en/projects/sky130-counter/) · Digital IC and FPGA design**<br>
-Across nine post-route timing corners, the tightest setup path ended at an output, while hold was limited by register feedback. In [Space BMC](https://peianchen.github.io/peian-chen/en/projects/space-bmc/), I use RTL simulation to distinguish a cleared timeout from a recovered host.
+- **Sensing and connected devices:** Nordic nRF, Zephyr, BLE/GATT, Android/Compose, Wear OS and device-to-cloud data flows.
+- **Experimental instruments:** electrochemical acquisition, pump/valve sequencing, biological imaging and feedback motion control.
+- **Digital design:** Verilog, state machines, memory interfaces, HPS/FPGA integration and self-checking verification.
 
-## Interactive work
+[Research platforms and publications](https://peianchen.github.io/peian-chen/en/#research) · [Detailed background and technical practice](docs/ENGINEERING_BACKGROUND.md)
 
-**[Open Taipei Bus Live](https://taipei-bus-live.onrender.com/)** · [How the map works](https://peianchen.github.io/peian-chen/en/projects/taipei-bus/)<br>
-Select a bus, then a stop. The marker follows an estimated route position; the countdown comes from a separate official stop feed.
+## More Public Projects
 
-## Engineering practice
+| Project | Scope |
+| --- | --- |
+| [nRF54L15 × MLX90614](https://github.com/peianchen/nRF54L15_MLX90614) | Zephyr/NCS infrared-temperature acquisition and BLE firmware |
+| [Galaxy Watch Sensor Monitor](https://github.com/peianchen/GalaxyWatchSensorMonitor) | On-demand skin-temperature acquisition on Wear OS |
+| [Taipei Bus Live](https://github.com/peianchen/taipei-bus-live) | Interactive transit map using official snapshots; beta |
 
-- **Devices:** KiCad, SolidWorks, Nordic nRF, ESP32, Zephyr, C/C++ and BLE.
-- **Data:** Kotlin, Jetpack Compose, Room, Python and Firebase for acquisition, offline storage and review.
-- **Verification:** Verilog, Questa, Quartus, KLayout and OpenSTA for simulation, connectivity and timing.
+## Graduate Coursework
 
-**Graduate coursework:** [8 FPGA labs](https://peianchen.github.io/peian-chen/en/projects/afpga/) · [5 medical imaging assignments](https://peianchen.github.io/peian-chen/en/projects/medical-imaging/) · [9 data structures and graph assignments](https://peianchen.github.io/peian-chen/en/projects/data-structures/)
-
-[Engineering notes and project index](https://github.com/peianchen/peianchen/blob/main/docs/ENGINEERING_BACKGROUND.md) · [Research background](https://peianchen.github.io/peian-chen/en/#research)
+| Collection | Contents |
+| --- | --- |
+| [NYCU-AFPGA](https://github.com/peianchen/NYCU-AFPGA-Labs) | Eight Verilog/DE1-SoC labs with source, methods, archived result images and analysis |
+| [Deep Learning in Medical Image Analysis](https://github.com/peianchen/NYCU-Deep-Learning-Medical-Image-Analysis) | Five assignments covering classification, segmentation and detection; code and aggregate results |
+| [Data Structures & Graph Algorithms](https://github.com/peianchen/NYCU-Data-Structures-Graph-Algorithms) | Nine C assignments with implementation, complexity analysis and results |
 
 ## Education
 
-**NYCU** · Ph.D. student, Electrical Engineering (2022–present, expected June 2027) · Master's degree, Biomedical Engineering (2020–2022)
+- **2022–present:** Electrical Engineering Ph.D. student, NYCU; expected June 2027.
+- **2020–2022:** Master's degree in Biomedical Engineering, NYCU.
+
+Research descriptions for projects with private code are available on the [website](https://peianchen.github.io/peian-chen/en/#projects). Public source links identify the repositories that can be explored directly.
