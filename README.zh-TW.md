@@ -4,17 +4,9 @@
 
 [個人網站](https://peianchen.github.io/peian-chen/) · [English](README.md) · [Email](mailto:chen861019@gmail.com)
 
-目前就讀國立陽明交通大學電機工程博士班，預計 2027 年 6 月畢業。我從實驗中的量測與控制需求出發，開發感測裝置、韌體與操作軟體。
+我目前就讀國立陽明交通大學電機工程博士班，預計 2027 年 6 月畢業。我的研究聚焦於**穿戴式感測裝置**與**太空實驗用的地面設備**。
 
-我的工作串接物理訊號與可使用的資料，涵蓋取樣排程、裝置通訊、應用程式狀態、儲存與分析。各專案記錄設計選擇，並區分軟體檢查、模擬與實體量測結果。
-
-## 代表作品
-
-| 專案 | 核心問題 | 深入閱讀 |
-| --- | --- | --- |
-| **ThermoPatch** | 如何在同一個 Android App 監看多枚 BLE 貼片的溫度與電量，並管理韌體更新？ | [專案介紹](https://peianchen.github.io/peian-chen/projects/thermopatch/) · [Android 程式](https://github.com/peianchen/ThermoPatch) |
-| **SpaceCellCam** | 如何協調補光、對焦、影像暫存與 SD 卡寫入，維持穩定的取像週期？ | [專案介紹](https://peianchen.github.io/peian-chen/projects/spacecellcam/) · [韌體](https://github.com/peianchen/SpaceCellCam) |
-| **Space BMC Core** | 心跳中斷後，在哪個時脈邊緣觸發逾時？什麼條件能清除逾時旗標？ | [專案介紹](https://peianchen.github.io/peian-chen/projects/space-bmc/) · [RTL 與 testbench](https://github.com/peianchen/Space-BMC-Core-SEMC) |
+我為感測貼片開發韌體與 Android 應用程式，讓研究人員能同時查看多個部位的溫度。在雙軸旋轉平台上，我用韌體協調相機補光、取像與存檔。專案文件分別說明軟體測試、模擬與實體量測的結果。
 
 ## 研究與工程方向
 
@@ -24,13 +16,21 @@
 
 [研究平台與發表](https://peianchen.github.io/peian-chen/#research) · [工程筆記與 22 個專案索引](docs/ENGINEERING_BACKGROUND.zh-TW.md)
 
+## 代表作品
+
+| 專案 | 設計重點 | 深入閱讀 |
+| --- | --- | --- |
+| **ThermoPatch** | Android App 分開處理六個部位的 BLE 溫度與電量通知，避免電量更新時把舊溫度誤當成新讀值。 | [專案介紹](https://peianchen.github.io/peian-chen/projects/thermopatch/) · [Android 程式](https://github.com/peianchen/ThermoPatch) |
+| **SpaceCellCam** | 若記憶體足夠，ESP32-S3 會先複製 JPEG 影像，讓相機在寫入 SD 卡前就能進入待機。 | [專案介紹](https://peianchen.github.io/peian-chen/projects/spacecellcam/) · [韌體](https://github.com/peianchen/SpaceCellCam) |
+| **Space BMC Core** | 用 Verilog 模擬心跳中斷與恢復，確認逾時旗標何時觸發、何時清除。旗標清除不代表主機已恢復服務。 | [專案介紹](https://peianchen.github.io/peian-chen/projects/space-bmc/) · [RTL 與 testbench](https://github.com/peianchen/Space-BMC-Core-SEMC) |
+
 ## 其他公開專案
 
 | 專案 | 內容 |
 | --- | --- |
+| [台北公車 Live](https://github.com/peianchen/taipei-bus-live) (beta) | 地圖依路線與車輛回報推估位置，站牌倒數則採用官方到站預估。 |
 | [nRF54L15 × MLX90614](https://github.com/peianchen/nRF54L15_MLX90614) | Zephyr/NCS 紅外線溫度擷取與 BLE 韌體 |
 | [Galaxy Watch Sensor Monitor](https://github.com/peianchen/GalaxyWatchSensorMonitor) | Wear OS 單次皮膚溫度量測 |
-| [台北公車 Live](https://github.com/peianchen/taipei-bus-live) | 使用官方快照資料的互動公車地圖，仍為 beta |
 
 ## 研究所課程實作
 

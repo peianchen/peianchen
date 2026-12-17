@@ -4,17 +4,9 @@
 
 [Portfolio](https://peianchen.github.io/peian-chen/en/) · [繁體中文](README.zh-TW.md) · [Email](mailto:chen861019@gmail.com)
 
-I am an Electrical Engineering Ph.D. student at National Yang Ming Chiao Tung University, Taiwan, with expected graduation in June 2027. I develop sensing devices, firmware and applications around experimental measurement and control needs.
+I am a Ph.D. student in Electrical Engineering at National Yang Ming Chiao Tung University in Taiwan, expecting to graduate in June 2027. I develop **wearable sensors** and **ground equipment for space experiments**.
 
-My work connects physical signals with usable data: acquisition timing, device communication, application state, storage and analysis. Project documentation records the design choices and distinguishes software checks, simulation and physical measurements.
-
-## Selected Systems
-
-| Project | Engineering question | Explore |
-| --- | --- | --- |
-| **ThermoPatch** | How can multiple BLE sensor patches share a clear monitoring and firmware-maintenance workflow? | [Case study](https://peianchen.github.io/peian-chen/en/projects/thermopatch/) · [Android source](https://github.com/peianchen/ThermoPatch) |
-| **SpaceCellCam** | How should lighting, focus, camera memory and SD writes fit into a repeatable capture cycle? | [Case study](https://peianchen.github.io/peian-chen/en/projects/spacecellcam/) · [Firmware](https://github.com/peianchen/SpaceCellCam) |
-| **Space BMC Core** | Exactly when should a missing heartbeat assert a timeout, and what clears it? | [Case study](https://peianchen.github.io/peian-chen/en/projects/space-bmc/) · [RTL and testbench](https://github.com/peianchen/Space-BMC-Core-SEMC) |
+I write firmware for sensor patches and build Android tools that let researchers monitor temperatures at several body sites at once. On a dual-axis rotating platform, my camera firmware coordinates lighting, image capture and storage. I document software tests, simulations and physical measurements separately.
 
 ## Research and Engineering
 
@@ -24,13 +16,21 @@ My work connects physical signals with usable data: acquisition timing, device c
 
 [Research platforms and publications](https://peianchen.github.io/peian-chen/en/#research) · [Detailed background and technical practice](docs/ENGINEERING_BACKGROUND.md)
 
+## Selected Systems
+
+| Project | Design decisions | Explore |
+| --- | --- | --- |
+| **ThermoPatch** | The Android app handles BLE temperature and battery updates separately for six body sites, so a battery update does not mark an old reading as new. | [Case study](https://peianchen.github.io/peian-chen/en/projects/thermopatch/) · [Android source](https://github.com/peianchen/ThermoPatch) |
+| **SpaceCellCam** | When memory permits, the ESP32-S3 copies the JPEG to a separate buffer so the camera can enter standby before the SD card write. | [Case study](https://peianchen.github.io/peian-chen/en/projects/spacecellcam/) · [Firmware](https://github.com/peianchen/SpaceCellCam) |
+| **Space BMC Core** | I simulate missed and returning heartbeats in Verilog to check when the timeout flag sets and clears. A cleared flag alone does not establish that the host has recovered. | [Case study](https://peianchen.github.io/peian-chen/en/projects/space-bmc/) · [RTL and testbench](https://github.com/peianchen/Space-BMC-Core-SEMC) |
+
 ## More Public Projects
 
 | Project | Scope |
 | --- | --- |
+| [Taipei Bus Live](https://github.com/peianchen/taipei-bus-live) (beta) | The map estimates bus positions from route data and vehicle reports. Stop countdowns use official arrival estimates. |
 | [nRF54L15 × MLX90614](https://github.com/peianchen/nRF54L15_MLX90614) | Zephyr/NCS infrared-temperature acquisition and BLE firmware |
 | [Galaxy Watch Sensor Monitor](https://github.com/peianchen/GalaxyWatchSensorMonitor) | On-demand skin-temperature acquisition on Wear OS |
-| [Taipei Bus Live](https://github.com/peianchen/taipei-bus-live) | Interactive transit map using official snapshots; beta |
 
 ## Graduate Coursework
 
